@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-07T01:02:35.771034+00:00",
+  "updatedAt": "2026-12-17T13:37:05.328238+00:00",
   "liveStreams": [],
   "upcomingStreams": [
+    {
+      "videoId": "bnxpboyuOrc",
+      "title": "SoftEOT Decoder Live | Railfan Radio Stream",
+      "channelId": "UCzDVvHcpWnu510JRLGnK-qg",
+      "channelName": "Main Channel",
+      "scheduledStartTime": "2026-12-19T19:00:00+00:00"
+    },
     {
       "videoId": "vLovnp70kUA",
       "title": "🎅 Christmas Isn't Over Yet! | SoftEOT LIVE",
